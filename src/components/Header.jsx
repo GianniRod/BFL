@@ -33,6 +33,10 @@ const NAV_ITEMS = [
         to: '/palmares', label: 'Palmarés',
         icon: icon(<><circle cx="12" cy="8" r="6" /><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11" /></>)
     },
+    {
+        to: '/scoreboard', label: 'Scoreboard',
+        icon: icon(<><rect x="2" y="6" width="20" height="12" rx="2" /><path d="M12 6v12M6 10v4M17 10v4" /></>)
+    },
 ];
 
 function Header() {
